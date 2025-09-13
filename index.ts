@@ -1,0 +1,1 @@
+console.log("MT NAME IS MAJID");
